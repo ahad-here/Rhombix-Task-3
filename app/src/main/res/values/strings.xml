@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TimeZoneConverter</string>
+    <string name="add_timezone">Add Time Zone</string>
+</resources>
